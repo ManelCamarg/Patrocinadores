@@ -1,0 +1,56 @@
+/* Define o estilo geral da página */
+body {
+    background-color: #e6e6e6; /* Cor de fundo cinza claro para o corpo da página */
+    overflow-y: hidden;        /* Remove a barra de rolagem vertical */
+}
+
+/* Estiliza o cabeçalho da página */
+header {
+    background-color: #f1f1f1; /* Cor de fundo cinza muito claro */
+    text-align: center;        /* Centraliza o texto dentro do cabeçalho */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a fonte do texto */
+    font-size: 35px;           /* Tamanho grande para o texto */
+    padding: 20px;             /* Espaçamento interno */
+    margin-bottom: 2px;        /* Espaço entre o cabeçalho e o próximo elemento */
+}
+
+/* Estiliza a seção principal que contém os artigos */
+section {
+    display: flex;                 /* Usa Flexbox para organizar os elementos filhos */
+    justify-content: space-around;/* Distribui os elementos com espaçamento uniforme */
+    align-items: center;          /* Alinha os itens verticalmente ao centro */
+    flex-wrap: wrap;              /* Permite que os itens quebrem para a próxima linha */
+    gap: 5px;                     /* Espaço entre os elementos */
+    padding: 20px;                /* Espaçamento interno da seção */
+    height: 750px;                /* Altura fixa da seção */
+}
+
+/* Estiliza cada "article", que parece representar um item com imagem */
+article {
+    background-color: #ff7cab;    /* Cor de fundo rosa */
+    border-radius: 70px;          /* Bordas arredondadas bem suaves */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra leve ao redor do artigo */
+    padding: 20px;                /* Espaçamento interno */
+    width: 220px;                 /* Largura fixa do artigo */
+    height: 220px;                /* Altura fixa do artigo */
+    text-align: center;           /* Centraliza o conteúdo dentro do artigo */
+    align-items: center;          /* Alinha itens no centro (não tem efeito aqui sem display flex) */
+    padding-top: 35px;            /* Espaçamento extra no topo para ajustar a posição do conteúdo */
+}
+
+/* Estiliza as imagens */
+img {
+    width: 200px;  /* Largura fixa para a imagem */
+    height: 200px; /* Altura fixa para a imagem */
+}
+
+/* Estiliza o rodapé */
+footer {
+    background-color: #f1f1f1; /* Mesma cor do cabeçalho para uniformidade */
+    color: #7e7e7e;            /* Cor do texto cinza escuro */
+    text-align: center;        /* Centraliza o texto */
+    font-family: Tahoma;       /* Fonte específica para o rodapé */
+    font-size: 15px;           /* Tamanho pequeno para o texto */
+    padding: 20px;             /* Espaçamento interno */
+    margin-bottom: 2px;        /* Pequeno espaçamento abaixo do rodapé */
+}
